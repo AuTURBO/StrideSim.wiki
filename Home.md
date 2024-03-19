@@ -1,4 +1,4 @@
-= Home =
+# Home
 
 Welcome to the StrideSim wiki!
 
@@ -12,6 +12,6 @@ So, Let's dive into our project!
 
 We always welcome to contribute this project :)
 
-==Table of Contents==
+## Table of Contents
 
-[[01. Before started|01. Before started]]
+[01. Before started](https://github.com/AuTURBO/StrideSim/wiki/01.-Before-started)
