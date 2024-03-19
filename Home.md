@@ -14,4 +14,4 @@ We always welcome to contribute this project :)
 
 ## Table of Contents
 
-01. [Before started](01.%20Before%20started)
+01. [Before started](01.%20Before%20started.md)
